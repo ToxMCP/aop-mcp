@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="265" viewBox="0 0 840 265" role="img" aria-labelledby="title desc">
+<title id="title">Nine key event relationships in AOP 529</title>
+<desc id="desc">The documented assay cutoff check found five consistent relationships and four with a reversal. The blocks group results and do not show pathway sequence.</desc>
+<rect x="0" y="0" width="840" height="265" rx="17" fill="#0e1a24"/>
+<text x="28" y="38" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#a9bacc" text-anchor="start" letter-spacing="1.3">AOP 529   /   LIVER STEATOSIS</text>
+<text x="812" y="38" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#a9bacc" text-anchor="end" letter-spacing="0">12 Apr 2026</text>
+<text x="28" y="84" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#f2f6fa" text-anchor="start" letter-spacing="0">How many links need a closer look?</text>
+<rect x="28" y="111" width="78" height="32" rx="6" fill="#86e0ce"/>
+<rect x="116" y="111" width="78" height="32" rx="6" fill="#86e0ce"/>
+<rect x="204" y="111" width="78" height="32" rx="6" fill="#86e0ce"/>
+<rect x="292" y="111" width="78" height="32" rx="6" fill="#86e0ce"/>
+<rect x="380" y="111" width="78" height="32" rx="6" fill="#86e0ce"/>
+<rect x="468" y="111" width="78" height="32" rx="6" fill="#f4c783"/>
+<path d="M474 139L492 115" fill="none" stroke="#976525" stroke-width="2" />
+<path d="M484 139L502 115" fill="none" stroke="#976525" stroke-width="2" />
+<path d="M494 139L512 115" fill="none" stroke="#976525" stroke-width="2" />
+<path d="M504 139L522 115" fill="none" stroke="#976525" stroke-width="2" />
+<path d="M514 139L532 115" fill="none" stroke="#976525" stroke-width="2" />
+<path d="M524 139L542 115" fill="none" stroke="#976525" stroke-width="2" />
+<rect x="556" y="111" width="78" height="32" rx="6" fill="#f4c783"/>
+<path d="M562 139L580 115" fill="none" stroke="#976525" stroke-width="2" />
+<path d="M572 139L590 115" fill="none" stroke="#976525" stroke-width="2" />
+<path d="M582 139L600 115" fill="none" stroke="#976525" stroke-width="2" />
+<path d="M592 139L610 115" fill="none" stroke="#976525" stroke-width="2" />
+<path d="M602 139L620 115" fill="none" stroke="#976525" stroke-width="2" />
+<path d="M612 139L630 115" fill="none" stroke="#976525" stroke-width="2" />
+<rect x="644" y="111" width="78" height="32" rx="6" fill="#f4c783"/>
+<path d="M650 139L668 115" fill="none" stroke="#976525" stroke-width="2" />
+<path d="M660 139L678 115" fill="none" stroke="#976525" stroke-width="2" />
+<path d="M670 139L688 115" fill="none" stroke="#976525" stroke-width="2" />
+<path d="M680 139L698 115" fill="none" stroke="#976525" stroke-width="2" />
+<path d="M690 139L708 115" fill="none" stroke="#976525" stroke-width="2" />
+<path d="M700 139L718 115" fill="none" stroke="#976525" stroke-width="2" />
+<rect x="732" y="111" width="78" height="32" rx="6" fill="#f4c783"/>
+<path d="M738 139L756 115" fill="none" stroke="#976525" stroke-width="2" />
+<path d="M748 139L766 115" fill="none" stroke="#976525" stroke-width="2" />
+<path d="M758 139L776 115" fill="none" stroke="#976525" stroke-width="2" />
+<path d="M768 139L786 115" fill="none" stroke="#976525" stroke-width="2" />
+<path d="M778 139L796 115" fill="none" stroke="#976525" stroke-width="2" />
+<path d="M788 139L806 115" fill="none" stroke="#976525" stroke-width="2" />
+<text x="28" y="182" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#86e0ce" text-anchor="start" letter-spacing="0">5</text>
+<text x="57" y="181" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="500" fill="#f2f6fa" text-anchor="start" letter-spacing="0">with the expected cutoff order</text>
+<text x="468" y="182" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#f4c783" text-anchor="start" letter-spacing="0">4</text>
+<text x="497" y="181" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="500" fill="#f2f6fa" text-anchor="start" letter-spacing="0">with a lower downstream cutoff</text>
+<path d="M28 210L812 210" fill="none" stroke="#293c4b" stroke-width="1" />
+<text x="28" y="242" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#a9bacc" text-anchor="start" letter-spacing="0">Each block represents one key event relationship.</text>
+<text x="812" y="242" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="600" fill="#f2f6fa" text-anchor="end" letter-spacing="0">AOP MCP</text>
+</svg>

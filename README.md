@@ -6,11 +6,22 @@
 [![Release](https://img.shields.io/github/v/release/ToxMCP/aop-mcp?sort=semver)](https://github.com/ToxMCP/aop-mcp/releases)
 [![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 
-> Part of **ToxMCP** Suite → https://github.com/ToxMCP/toxmcp
+**AOP MCP connects AI assistants to AOP-Wiki and AOP-DB to review adverse outcome pathways (AOPs).** Trace a proposed mechanism from the first molecular interaction to an adverse effect. Find assays for each key event, compare the evidence for individual links and draft a pathway for expert review.
 
+[Quick start](#quick-start) · [Scientific examples](./docs/quickstarts/live-scientific-examples.md) · [ToxMCP suite](https://github.com/ToxMCP/toxmcp)
 
-**Public MCP endpoint for Adverse Outcome Pathway (AOP) discovery, scientific review, and draft-to-publication workflows.**  
-Expose AOP-Wiki, AOP-DB, CompTox, semantic tooling, quantitative review helpers, and draft review/export flows to any MCP-aware agent (Codex CLI, Gemini CLI, Claude Code, etc.).
+<details>
+<summary>Worked example · Do the assays support the proposed pathway to liver steatosis?</summary>
+
+[AOP 529](https://aopwiki.org/aops/529) describes how a chemical binding to a receptor in the PPAR family could disrupt lipid metabolism and lead to fat accumulation in the liver. In a [documented review](https://github.com/ToxMCP/aop-mcp/blob/4ecd15050e4fb3b4a524beb82cb69008634cdf38/docs/quickstarts/live-scientific-examples.md), AOP MCP rated the written evidence as strong but gave the pathway a low overall confidence rating. A separate assay check flagged **four of nine links** between key events.
+
+![AOP 529 review. Five key event relationships follow the expected assay cutoff order and four have a reversal.](./assets/aop-529-review.svg)
+
+In all four cases, the downstream assay had a lower activity cutoff than the upstream assay for the same chemical. Could differences in assay sensitivity explain the reversal? Check what each assay measures before revising the pathway. Cutoff concentrations alone cannot tell us which event happened first.
+
+</details>
+
+[in4R](https://www.in4r.ai/services/toxicology-ai-agents) founder [Ivo Djidrovski, PhD](https://www.in4r.ai/founder) took part in the [AI4AOP Challenge](https://joint-research-centre.ec.europa.eu/scientific-activities/reference-and-measurement/european-union-reference-laboratories/eu-reference-laboratory-alternatives-animal-testing-eurl-ecvam/boosting-adverse-outcome-pathway-framework-ai_en). In May 2026, he joined the [hackathon at the European Commission’s Joint Research Centre in Ispra](https://www.linkedin.com/posts/clemenswittwehr_what-an-inspiring-two-days-at-the-ai4aop-activity-7458147599313772565-Sbc7) to explore how AI can support pathway development.
 
 ## Architecture
 
