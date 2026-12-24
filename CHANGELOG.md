@@ -1,6 +1,14 @@
 # Changelog
 
-## [Unreleased] — 0.10.1
+## [Unreleased]
+
+## v0.10.2 — 2026-12-24
+
+- Require certifi 2026.10.19 and opentelemetry-api 1.45.2 or newer in the package metadata, excluding versions with published advisories. Refresh both in the main and legacy client locks, and filelock in the audit toolchain.
+- Illustrate an AOP 529 assay review in the README.
+- No tool, schema or scientific contract changes.
+
+## v0.10.1 — 2026-10-08
 
 - Return the existing `sparse_evidence` confidence assessment for pathways with no KERs when optional supplemental signals are absent, instead of raising `KeyError`. Unassessed dimensions and limitations remain explicit; no evidence ratings are invented.
 - Advertise only enabled MCP capabilities to legacy clients, matching the already merged discovery correction.
